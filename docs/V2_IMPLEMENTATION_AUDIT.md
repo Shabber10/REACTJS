@@ -1,8 +1,12 @@
 # REACTJS Masterclass — Version 2.0 Implementation Audit
 
-**Audit Date:** 2026-12-08  
+> [!NOTE]
+> **Historical Baseline Document (Updated 2026-12-10):**  
+> This document records the **Phase 0 pre-implementation baseline** captured on **2026-12-08** before Version 2.0 changes were applied. The gaps listed below (missing runnable examples, missing exercises, missing CI, missing DevPulse Pro code, visible test answers) have since been **implemented and verified**—see [V2_FINAL_REPORT.md](V2_FINAL_REPORT.md) for current verification status.
+
+**Audit Date:** 2026-12-08 (Historical Baseline)  
 **Repository:** `Shabber10/REACTJS`  
-**Phase:** Phase 0 — Repository Audit (Read-Only Inspection; no existing files modified or deleted)
+**Phase:** Phase 0 — Repository Audit (Read-Only Inspection)
 
 ---
 

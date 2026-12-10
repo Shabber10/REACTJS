@@ -2,6 +2,16 @@
 
 This directory contains **13 focused, runnable Vite + React applications** paired with the 31-day curriculum. Each example has its own `package.json`, `package-lock.json`, `vite.config.js`, and `README.md`.
 
+## Version Compatibility Policy
+
+All runnable apps in `examples/` and `capstone/DevPulse-Pro/` are pinned via `package-lock.json` and tested against **Node.js 22+ LTS** with the following stable versions:
+- **React / React DOM:** `^18.3.1` (Lessons in `DAY-26` explicitly mark React 19-specific APIs such as `useActionState`, `useFormStatus`, and `useOptimistic`)
+- **Vite:** `^6.0.0` (`@vitejs/plugin-react` `^4.3.4`)
+- **React Router:** `^6.28.0` (`08-routing`, `DevPulse-Pro`)
+- **Zustand:** `^5.0.0` (`09-state-management`, `DevPulse-Pro`)
+- **TanStack Query:** `^5.62.0` (`10-api-integration`, `DevPulse-Pro`)
+- **Vitest + RTL:** `vitest ^2.1.8`, `@testing-library/react ^16.1.0`, `@testing-library/user-event ^14.5.2` (`13-testing`, `DevPulse-Pro`)
+
 ## Examples Index
 
 | # | Directory | Topic | Related Days |

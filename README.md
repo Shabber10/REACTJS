@@ -34,14 +34,17 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 
 ---
 
-## 🚀 Beginner Quick Start
+## 🚀 Beginner Quick Start & Learning Loop
+
+Follow this recommended study loop for every topic:
+**`Read → Understand → Predict → Code → Run → Debug → Practice → Build`**
 
 1. **Check your environment:** Follow the **[Environment Setup Guide (SETUP.md)](SETUP.md)** to install Node.js LTS and configure VS Code + React DevTools.
-2. **Review modern JavaScript (optional):** Keep **[JavaScript Prerequisites (docs/JAVASCRIPT_PREREQUISITES.md)](docs/JAVASCRIPT_PREREQUISITES.md)** handy for `const`/`let`, arrow functions, destructuring, `.map()`, `.filter()`, modules, and `async`/`await`.
-3. **Follow the roadmap:** Use **[Learning Roadmap (docs/LEARNING_ROADMAP.md)](docs/LEARNING_ROADMAP.md)** and track your study in **[Progress Tracker (docs/PROGRESS_TRACKER.md)](docs/PROGRESS_TRACKER.md)**.
-4. **Core Engineering Guides:** Read **[State Management Comparison](docs/STATE_MANAGEMENT_GUIDE.md)**, **[TypeScript with React](docs/TYPESCRIPT_WITH_REACT.md)**, **[Accessibility Guide](docs/ACCESSIBILITY_GUIDE.md)**, and **[Real-World Frontend Guide](docs/PRODUCTION_FRONTEND_GUIDE.md)**.
-5. **Navigate lessons sequentially:** Each lesson includes `[Previous Lesson]` and `[Next Lesson]` links at the top and bottom.
-6. **Test your knowledge:** Complete the 17 assessment modules in **[Tests/](Tests/)**.
+2. **Pass the JavaScript Readiness Check (Recommended Entry Gate):** Complete the 6-question self-assessment in **[JavaScript Prerequisites (docs/JAVASCRIPT_PREREQUISITES.md)](docs/JAVASCRIPT_PREREQUISITES.md)** before starting Day 01.
+3. **Learn how to think & debug in React:** Keep **[How to Think Before Writing React Code](docs/HOW_TO_THINK_IN_REACT.md)** and **[React Debugging for Beginners](docs/REACT_DEBUGGING_FOR_BEGINNERS.md)** open while coding.
+4. **Follow the roadmap & milestone:** Use **[Learning Roadmap (docs/LEARNING_ROADMAP.md)](docs/LEARNING_ROADMAP.md)**, complete the **[Day 10 Milestone Project](projects/day-10-milestone-task-tracker.md)** after Phase 2, and track your study in **[Progress Tracker (docs/PROGRESS_TRACKER.md)](docs/PROGRESS_TRACKER.md)**.
+5. **Core Engineering Guides:** Read **[State Management Comparison](docs/STATE_MANAGEMENT_GUIDE.md)**, **[TypeScript with React](docs/TYPESCRIPT_WITH_REACT.md)**, **[Accessibility Guide](docs/ACCESSIBILITY_GUIDE.md)**, and **[Real-World Frontend Guide](docs/PRODUCTION_FRONTEND_GUIDE.md)**.
+6. **Navigate lessons, examples, exercises & tests:** Each lesson includes `[Previous Lesson]` and `[Next Lesson]` links; pair theory with **[examples/](examples/README.md)**, **[exercises/](exercises/README.md)**, **[projects/](projects/README.md)**, and **[Tests/](Tests/README.md)**.
 
 ---
 

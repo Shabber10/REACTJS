@@ -1,6 +1,14 @@
 # 📝 Modular Assessments & Self-Testing (`Tests/`)
 
-All **17 assessment modules** cover theory, scenario-based architecture, and practical coding challenges. Answers are collapsed inside `<details>` blocks so you can attempt every question before checking the solution.
+All **17 assessment modules** cover theory, scenario-based architecture, and practical coding challenges. Answers and reference solutions are collapsed inside `<details>` blocks so you can attempt every question before checking the solution.
+
+## Scoring Rubric & Self-Evaluation
+
+| Score | Readiness Level | Recommended Next Step |
+|:---:|:---|:---|
+| **80–100%** | Ready to Advance | Move to the next Day/Phase and complete its hands-on exercise |
+| **60–79%** | Developing | Review the missed lesson's Common Mistakes & Revision Checklist |
+| **Below 60%** | Needs Foundation | Re-read the lesson, run the matching `examples/` app, and retry cold |
 
 ## Assessment Categories
 

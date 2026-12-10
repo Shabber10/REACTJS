@@ -1,6 +1,26 @@
 # 🟨 JavaScript Prerequisites for React (ES6+)
 
-> **Note:** You do **not** need to be a JavaScript expert before exploring Day 01. Keep this guide open as a quick reference whenever a React lesson uses modern JavaScript syntax.
+> **Recommended Entry Check:** If you can answer at least **5 of the 6** self-assessment questions below without guessing, you are ready for **Day 01**. Otherwise, read this guide first and complete each mini-exercise before starting React.
+
+<details>
+<summary>Quick Self-Assessment (6 Questions — Try Before Expanding Answers)</summary>
+
+1. Why does `[1, 2, 3].map(n => n * 2)` return `[2, 4, 6]` while `.forEach(...)` returns `undefined`?
+2. What is the value of `role` in `const { name, role = 'member' } = { name: 'Asha' }`?
+3. How do you add `'Task 2'` to `const tasks = ['Task 1']` **without** mutating `tasks`?
+4. Why does `const fn = (id) => { id: id }` return `undefined` instead of an object?
+5. When using `fetch()`, why should you check `if (!response.ok)` even inside a `try/catch` block?
+6. What is the difference between `export default Card` and `export function CardHeader()` when importing?
+
+**Answers:**
+1. `.map()` returns a new transformed array (which React uses to render JSX lists); `.forEach()` always returns `undefined`.
+2. `'member'` (default destructuring fallback when the property is `undefined`).
+3. `const nextTasks = [...tasks, 'Task 2'];` (spread syntax creates a new array).
+4. Curly braces `{ ... }` open a function body; wrap object literals in parentheses: `(id) => ({ id })`.
+5. `fetch()` only rejects on network failures; HTTP `404` or `500` responses still resolve unless you check `response.ok`.
+6. Default exports are imported without braces (`import Card from './Card'`); named exports require braces (`import { CardHeader } from './Card'`).
+
+</details>
 
 React is JavaScript. Nearly every bug beginners hit in React—such as mutated state not re-rendering, missing returns in `.map()`, or `undefined` props—comes from a JavaScript concept rather than React itself.
 
