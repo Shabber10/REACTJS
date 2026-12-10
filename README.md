@@ -34,10 +34,12 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 
 ---
 
-## 🚀 Beginner Quick Start & Learning Loop
+## 🚀 Beginner-First Learning Philosophy & Study Method
+
+> **Our Rule:** *We introduce one concept at a time. Every example starts with the simplest understandable implementation. Advanced syntax and professional patterns are introduced only after the learner understands the fundamentals.* (See [Beginner Code Audit](docs/BEGINNER_CODE_AUDIT.md) and [Beginner Code Review Checklist](docs/BEGINNER_CODE_REVIEW_CHECKLIST.md).)
 
 Follow this recommended study loop for every topic:
-**`Read → Understand → Predict → Code → Run → Debug → Practice → Build`**
+**`Read → Predict → Type & Run → Modify → Debug → Practice → Build`**
 
 1. **Check your environment:** Follow the **[Environment Setup Guide (SETUP.md)](SETUP.md)** to install Node.js LTS and configure VS Code + React DevTools.
 2. **Pass the JavaScript Readiness Check (Recommended Entry Gate):** Complete the 6-question self-assessment in **[JavaScript Prerequisites (docs/JAVASCRIPT_PREREQUISITES.md)](docs/JAVASCRIPT_PREREQUISITES.md)** before starting Day 01.

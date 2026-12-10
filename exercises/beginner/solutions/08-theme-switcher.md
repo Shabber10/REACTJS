@@ -5,21 +5,25 @@
 ## Reference Solution
 
 ```jsx
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 
 export default function ThemeSwitcher() {
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
-  useEffect(() => {
-    localStorage.setItem('theme', theme);
-  }, [theme]);
+  const [theme, setTheme] = useState('light');
+
+  function toggleTheme() {
+    setTheme((t) => (t === 'light' ? 'dark' : 'light'));
+  }
+
   return (
     <div data-theme={theme}>
       <p>Theme: {theme}</p>
-      <button type="button" onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}>Toggle Theme</button>
+      <button type="button" onClick={toggleTheme}>
+        Toggle Theme
+      </button>
     </div>
   );
 }
 ```
 
 ## Explanation
-Lazy `useState` reads `localStorage` only once on mount; `useEffect` syncs updates back to storage.
+Uses only `useState` and a named click handler so beginners can practice state toggling before learning `useEffect`.

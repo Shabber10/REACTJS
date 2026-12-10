@@ -6,8 +6,9 @@
 Create a light/dark theme toggle that updates component styling and persists the choice in `localStorage`.
 
 ## Requirements
-- Initialize theme from `localStorage` lazily.
-- Toggle between `'light'` and `'dark'`.
+- Initialize theme to `'light'`.
+- Toggle between `'light'` and `'dark'` on button click.
+- *(Optional Day 08+ bonus: persist the theme in `localStorage` once you have learned `useEffect`.)*
 
 ## Expected Behavior
 Theme persists across page reloads.
@@ -26,14 +27,14 @@ export default function ThemeSwitcher() {
 - Handle `localStorage` errors gracefully.
 
 ## Edge Cases
-- Invalid stored value
-- First visit with empty storage
+- Passing a string `'light'` or `'dark'` to `data-theme`.
+- Updating theme cleanly with a functional updater.
 
 ## Hints
 <details>
 <summary>Click to reveal hints</summary>
 
-- Pass a function to `useState(() => ...)` for lazy initialization.
+- Use `setTheme((t) => (t === 'light' ? 'dark' : 'light'))`.
 
 </details>
 

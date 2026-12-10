@@ -9,19 +9,14 @@ function TopicCard({ title, level }) {
 
 export default function App() {
   const courseName = 'React JS Masterclass';
-  const topics = [
-    { id: 1, title: 'JSX Syntax & Expressions', level: 'Beginner' },
-    { id: 2, title: 'Functional Components', level: 'Beginner' },
-    { id: 3, title: 'Semantic HTML in React', level: 'Beginner' },
-  ];
 
   return (
     <main>
       <h1>{courseName}</h1>
-      <p>Rendering reusable UI blocks with JSX:</p>
-      {topics.map((topic) => (
-        <TopicCard key={topic.id} title={topic.title} level={topic.level} />
-      ))}
+      <p>Rendering reusable UI blocks with JSX (no .map() needed yet):</p>
+      <TopicCard title="JSX Syntax & Expressions" level="Beginner" />
+      <TopicCard title="Functional Components" level="Beginner" />
+      <TopicCard title="Semantic HTML in React" level="Beginner" />
     </main>
   );
 }
