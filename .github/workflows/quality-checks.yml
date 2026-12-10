@@ -1,0 +1,59 @@
+name: Quality Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  docs-and-links:
+    name: Validate Markdown, Links & Example Structure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Markdown files
+        run: python scripts/validate_markdown.py
+      - name: Validate internal links
+        run: python scripts/validate_links.py
+      - name: Validate example project manifests
+        run: python scripts/validate_examples.py
+
+  examples-build-and-test:
+    name: Build & Test Runnable Examples
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install, test, and build all examples
+        run: |
+          for dir in examples/*/; do
+            echo "=== Checking $dir ==="
+            (cd "$dir" && npm ci && npm run build)
+          done
+          (cd examples/13-testing && npm test)
+
+  capstone-build-and-test:
+    name: Build & Test DevPulse Pro Capstone
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build and test DevPulse Pro (if present)
+        run: |
+          if [ -f "capstone/DevPulse-Pro/package.json" ]; then
+            cd capstone/DevPulse-Pro
+            npm ci
+            npm run lint
+            npm test
+            npm run build
+          else
+            echo "capstone/DevPulse-Pro not yet initialized; skipping."
+          fi

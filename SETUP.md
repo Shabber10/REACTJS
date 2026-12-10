@@ -150,4 +150,12 @@ git --version
 
 If all three commands print their respective versions without error, your environment is 100% ready.
 
-**Proceed to [DAY-01 Introduction to React and Modern Ecosystem](DAY-01%20Introduction%20to%20React%20and%20Modern%20Ecosystem/1.%20What%20is%20React%20and%20Evolution%20%28React%200.3%20to%20React%2018%20and%20React%2019%29.md) to begin Day 1! 🚀**
+---
+
+## 8. Running Repository Examples & Capstone (V2.0 Roadmap)
+
+- **Fresh Playground App:** Use the Vite commands in Section 3 above to test snippets from `DAY-01` through `DAY-30`.
+- **Runnable Examples (`examples/`):** 13 focused Vite + React apps are ready in [examples/README.md](examples/README.md). Inside any example folder, run `npm install` followed by `npm run dev` (or `npm run build` / `npm test`).
+- **Capstone (`capstone/DevPulse-Pro/`):** Being built in Phase 7 of the V2.0 upgrade.
+
+**Proceed to [DAY-01 Introduction to React and Modern Ecosystem](DAY-01%20Introduction%20to%20React%20and%20Modern%20Ecosystem/1.%20What%20is%20React%20and%20Evolution%20%28React%200.3%20to%20React%2018%20and%20React%2019%29.md) to begin Day 1, or review [JavaScript Prerequisites](docs/JAVASCRIPT_PREREQUISITES.md) first! 🚀**
