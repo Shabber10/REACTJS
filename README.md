@@ -13,6 +13,15 @@
 
 Welcome to the **Comprehensive React JS Masterclass**! This repository is structured into **31 learning days**, **127 Markdown lessons**, **6 progressive phases**, and **17 modular assessment files**.
 
+> [!IMPORTANT]
+> **New to Programming or JavaScript? Start Here!**
+> React is a JavaScript library—learning React without JavaScript fundamentals (arrow functions, `map`/`filter`/`reduce`, destructuring, spread/rest, `import`/`export`, `async`/`await`, objects & arrays) leads to copying code without understanding it.
+>
+> - **Step 1 — Prerequisite:** [**JavaScript Masterclass (`Shabber10/JAVASCRIPT`)**](https://github.com/Shabber10/JAVASCRIPT) — Learn JavaScript fundamentals from zero to confident before starting React.
+> - **Step 2 — Main Course:** **React JS Masterclass (`Shabber10/REACTJS`)** — Learn React from fundamentals to production applications.
+>
+> *If you don't know JavaScript yet, start with our [JavaScript Masterclass](https://github.com/Shabber10/JAVASCRIPT). If you already know JavaScript, take the [6-question JavaScript Readiness Check](docs/JAVASCRIPT_PREREQUISITES.md) and begin React at Day 01!*
+
 > **Repository Status (Version 2.0):**  
 > - **Curriculum & Assessments (127 lessons, 17 tests):** Documented, audited, and upgraded (Difficulty/Time metadata, Revision Checklists, Mermaid diagrams, collapsible test answers; see [docs/TECHNICAL_REVIEW_LOG.md](docs/TECHNICAL_REVIEW_LOG.md)).  
 > - **Documentation & Guides:** Implemented (`LEARNING_ROADMAP.md`, `JAVASCRIPT_PREREQUISITES.md`, `STATE_MANAGEMENT_GUIDE.md`, `TYPESCRIPT_WITH_REACT.md`, `ACCESSIBILITY_GUIDE.md`, `PRODUCTION_FRONTEND_GUIDE.md`, `PROGRESS_TRACKER.md`, `CONTRIBUTING.md`, `CHANGELOG.md`).  
