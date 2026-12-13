@@ -20,7 +20,7 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 > - **Step 1 — Prerequisite:** [**JavaScript Masterclass (`Shabber10/JAVASCRIPT`)**](https://github.com/Shabber10/JAVASCRIPT) — Learn JavaScript fundamentals from zero to confident before starting React.
 > - **Step 2 — Main Course:** **React JS Masterclass (`Shabber10/REACTJS`)** — Learn React from fundamentals to production applications.
 >
-> *If you don't know JavaScript yet, start with our [JavaScript Masterclass](https://github.com/Shabber10/JAVASCRIPT). If you already know JavaScript, take the [6-question JavaScript Readiness Check](docs/JAVASCRIPT_PREREQUISITES.md) and begin React at Day 01!*
+> *If you don't know JavaScript yet, start with our [JavaScript Masterclass](https://github.com/Shabber10/JAVASCRIPT). If you already know JavaScript, take the [6-question JavaScript Readiness Check](docs/JAVASCRIPT_PREREQUISITES.md) first—if you score below 5/6, pause and complete Phases 1–4 of the JavaScript Masterclass before starting Day 01, because skipping these fundamentals is the #1 reason React beginners get stuck.*
 
 > **Repository Status (Version 2.0):**  
 > - **Curriculum & Assessments (127 lessons, 17 tests):** Documented, audited, and upgraded (Difficulty/Time metadata, Revision Checklists, Mermaid diagrams, collapsible test answers; see [docs/TECHNICAL_REVIEW_LOG.md](docs/TECHNICAL_REVIEW_LOG.md)).  
@@ -36,6 +36,7 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 
 - **Core React (18 & 19):** JSX, components, props, state, events, hooks (`useState`, `useEffect`, `useRef`, `useReducer`, `useId`), custom hooks, Context API, concurrent features, `Suspense`, and React 19 Actions.
 - **Ecosystem:** Vite, React Router v6+, Zustand, Redux Toolkit, TanStack Query v5, React Hook Form + Zod, CSS Modules, Tailwind CSS, Framer Motion, Vitest, and React Testing Library.
+- **Estimated Total Study Time:** **~45–60 hours total** (~1.5–2 hours per day across 31 days, including lessons, runnable examples, 30 exercises, and the DevPulse Pro capstone).
 - **Difficulty Levels:**
   - **Beginner (Days 01–07):** Prerequisites, JSX, components, props, conditionals, lists, `useState`, events.
   - **Intermediate (Days 08–22):** Effects, refs, custom hooks, Context, performance, concurrent features, `Suspense`, patterns, portals, forms, routing, global & server state.
