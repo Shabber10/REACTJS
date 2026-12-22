@@ -32,6 +32,14 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 
 ---
 
+<!-- DEMO_START -->
+## 🎬 Demo
+
+![Demo](assets/demo.gif)
+
+> [Watch HD Video (MP4)](assets/demo.mp4)
+<!-- DEMO_END -->
+
 ## 🎯 Learning Goals & Technology Coverage
 
 - **Core React (18 & 19):** JSX, components, props, state, events, hooks (`useState`, `useEffect`, `useRef`, `useReducer`, `useId`), custom hooks, Context API, concurrent features, `Suspense`, and React 19 Actions.
