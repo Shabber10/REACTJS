@@ -32,13 +32,6 @@ Welcome to the **Comprehensive React JS Masterclass**! This repository is struct
 
 ---
 
-<!-- DEMO_START -->
-## 🎬 Demo
-
-![Demo](assets/demo.gif)
-
-> [Watch HD Video (MP4)](assets/demo.mp4)
-<!-- DEMO_END -->
 
 ## 🎯 Learning Goals & Technology Coverage
 
